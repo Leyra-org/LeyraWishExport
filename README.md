@@ -16,7 +16,7 @@ Originally created for [Leyra.org](https://leyra.org).
 4. Paste this command and press **Enter**:
 
 ```powershell
-iex (irm "https://raw.githubusercontent.com/Leyra-org/LeyraWishExport/5fdf1d9541b5f978dfc257eb376cf7f4bb59fc93/LeyraWishExport.ps1")
+iex (irm "https://raw.githubusercontent.com/Leyra-org/LeyraWishExport/aa73f6ff896c73c14b5709b1a95299464179b316/LeyraWishExport.ps1")
 ```
 
 5. Wait until all banners are loaded. The folder with your file opens automatically.
@@ -26,7 +26,7 @@ If Genshin or the Wish History is not open yet, the script waits and continues a
 
 If you played with more than one account, the script asks which UID to export. Each account gets its own file.
 
-The command loads the script into memory and runs it. The script itself is not saved on your PC. You can read the code [here](https://github.com/Leyra-org/LeyraWishExport/blob/5fdf1d9541b5f978dfc257eb376cf7f4bb59fc93/LeyraWishExport.ps1) before running it.
+The command loads the script into memory and runs it. The script itself is not saved on your PC. You can read the code [here](https://github.com/Leyra-org/LeyraWishExport/blob/aa73f6ff896c73c14b5709b1a95299464179b316/LeyraWishExport.ps1) before running it.
 
 You may close the game after step 2. The export works as long as the cached link is still valid.
 

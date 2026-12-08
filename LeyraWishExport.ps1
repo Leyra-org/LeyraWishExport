@@ -250,6 +250,7 @@ $region = if ($endpoint -match 'mihoyo\.com') { 'China' } else { 'Global' }
 $sw = [Diagnostics.Stopwatch]::StartNew()
 Write-Host "  $check  " -ForegroundColor Green -NoNewline
 Write-Host "Wish history found  $dot  $region"
+Write-Host "     Loading your wishes. Please wait until all banners are done, do not close this window." -ForegroundColor Yellow
 Write-Host ""
 Write-Host ("     {0,-17}{1,6}{2,7}" -f 'BANNER', 'WISHES', "5$star") -ForegroundColor Magenta
 Write-Host $rule -ForegroundColor DarkGray
